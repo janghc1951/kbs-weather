@@ -1,0 +1,35 @@
+{
+  "name": "kbs-weather",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "studio": "remotion studio",
+    "render": "node scripts/render.mjs",
+    "gif": "node scripts/mp4-to-gif.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.464",
+    "@remotion/cli": "4.0.464",
+    "@remotion/google-fonts": "4.0.464",
+    "@remotion/player": "4.0.464",
+    "@remotion/renderer": "4.0.464",
+    "next": "^14.2.35",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.464"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.10",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.19",
+    "ffmpeg-static": "^5.3.0",
+    "postcss": "^8.4.39",
+    "tailwindcss": "^3.4.6",
+    "typescript": "^5.5.3"
+  }
+}

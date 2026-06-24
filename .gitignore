@@ -1,0 +1,17 @@
+/node_modules
+/.next
+/out
+/build
+.DS_Store
+*.pem
+npm-debug.log*
+.env*.local
+.env
+next-env.d.ts
+
+# API 키가 포함된 기획 문서 (커밋 금지)
+api.md
+
+# Remotion
+/out
+.remotion
